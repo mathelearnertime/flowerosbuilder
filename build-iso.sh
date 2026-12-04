@@ -19,8 +19,7 @@ sudo lb config \
   --architectures amd64 \
   --binary-images iso-hybrid \
   --archive-areas "main contrib non-free non-free-firmware" \
-  --mirror-chroot-security "http://security.debian.org/debian-security" \
-  --mirror-binary-security "http://security.debian.org/debian-security" \
+  --security false \
   --debian-installer false \
   --bootappend-live "boot=live components username=flower hostname=flower-os"
 
