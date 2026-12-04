@@ -1,0 +1,11 @@
+#!/bin/sh
+set -e
+id flower >/dev/null 2>&1 || useradd -m -s /bin/bash flower
+usermod -aG audio,video,plugdev,netdev,sudo flower || true
+chmod 755 /usr/local/bin/flower-serve
+chmod 755 /etc/xdg/openbox/autostart
+systemctl enable NetworkManager
+systemctl enable lightdm
+systemctl enable flower-web.service
+mkdir -p /home/flower/.config
+chown -R flower:flower /home/flower

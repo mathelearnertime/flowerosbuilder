@@ -1,0 +1,3 @@
+#!/bin/sh
+nm-applet &
+(sleep 2; chromium --no-first-run --disable-infobars --disable-session-crashed-bubble --start-fullscreen --kiosk http://127.0.0.1:8080/) &

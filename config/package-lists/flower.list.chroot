@@ -1,0 +1,33 @@
+# FL0W3R OS live desktop and graphical installer (Debian 13 / trixie)
+live-boot
+live-config
+systemd-sysv
+xserver-xorg
+xinit
+openbox
+lightdm
+lightdm-gtk-greeter
+chromium
+network-manager
+network-manager-gnome
+pipewire
+wireplumber
+pavucontrol
+alsa-utils
+fonts-liberation
+fonts-noto-color-emoji
+ca-certificates
+curl
+wget
+sudo
+nano
+python3
+# Graphical installer and Debian EFI integration
+calamares
+calamares-settings-debian
+efibootmgr
+grub-efi-amd64
+grub-efi-amd64-bin
+grub-efi-amd64-signed
+shim-signed
+os-prober

@@ -1,0 +1,16 @@
+[Unit]
+Description=FL0W3R local desktop web server
+After=network.target
+Wants=network.target
+
+[Service]
+Type=simple
+User=flower
+Group=flower
+WorkingDirectory=/opt/flower/site
+ExecStart=/usr/local/bin/flower-serve
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target
